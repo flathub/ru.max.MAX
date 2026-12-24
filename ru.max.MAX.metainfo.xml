@@ -39,8 +39,11 @@
     <control>touch</control>
   </recommends>
   <releases>
-    <release version="26.45.1" date="2026-12-16">
+    <release version="26.46.0" date="2026-12-23">
       <description></description>
+    </release>
+    <release version="26.45.1" date="2026-12-16">
+      <description/>
     </release>
     <release version="26.44.1" date="2026-12-10">
       <description/>
