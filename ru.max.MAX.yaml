@@ -117,9 +117,9 @@ modules:
     sources:
       - type: extra-data
         filename: MAX.deb
-        url: https://download.max.ru/linux/deb/pool/main/m/max/MAX-26.46.0.87845.deb
-        sha256: 491cf8bfe0d8963ce1d3138d5a53613aab2da9db3f8f7f96300e8bdbdae33a12
-        size: 327190816
+        url: https://download.max.ru/linux/deb/pool/main/m/max/MAX-26.46.1.88674.deb
+        sha256: bee59b23714e69a89cdcf8019b76082d49a5d69858c0621126fc1187e7f8fc7e
+        size: 327192672
         x-checker-data:
           type: debian-repo
           package-name: max
